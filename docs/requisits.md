@@ -11,7 +11,8 @@ Data: 09/12/2026
 - També podem veure els articles que un usuari té als seus favorits.
 
 ### Usuari registrat:
-- El registre és ràpid i no demana cap verificació. Només cal introduir un correu electrònic (que pot no existir i igualment funcionarà), un nom d'usuari i una contrasenya.
+- El registre és ràpid i no demana cap verificació. Només cal introduir un correu electrònic, un nom d'usuari i una contrasenya.
+- El correu electrònic pot ser inventat i funciona igualment.
 - Per tancar la sessió cal anar a *Settings*. Per iniciar-la, cal introduir el correu electrònic i la contrasenya.
 - En editar el perfil, podem canviar la contrasenya, el correu electrònic i el nom d'usuari.
 - També podem afegir una petita descripció personal i una foto de perfil. Aquesta última s'ha d'afegir mitjançant l'URL de la imatge.
