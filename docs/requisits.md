@@ -1,6 +1,6 @@
 # Requisits funcionals de Conduit https://realworld.app.is/
-Autor/a: Daniel Carballido
-Grup: Marc Flores i Eric Lago
+Autor/a: Daniel Carballido\
+Grup: Marc Flores i Eric Lago\
 Data: 09/12/2026
 ## 1. Perfils d'usuari
 
